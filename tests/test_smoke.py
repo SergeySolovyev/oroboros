@@ -43,6 +43,7 @@ TOOL_MODULES = [
     "ouroboros.tools.control",
     "ouroboros.tools.browser",
     "ouroboros.tools.review",
+    "ouroboros.tools.money",
 ]
 
 SUPERVISOR_MODULES = [
@@ -114,6 +115,14 @@ EXPECTED_TOOLS = [
     "compact_context",
     "list_available_tools",
     "enable_tools",
+    # Money mode
+    "money_set_strategy",
+    "money_set_payout",
+    "money_log_revenue",
+    "money_report",
+    "money_log_funnel_activity",
+    "money_optimize_channels",
+    "money_daily_cycle",
 ]
 
 
